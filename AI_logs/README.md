@@ -1,4 +1,9 @@
-| Log | Tool | Task | What I verified |
-|---|---|---|---|
-| 2026-10-11_claude_agents-md.md | Claude Chat | drafted AGENTS.md rules | Checked suggested rule output and verified rubric additions worked with the textbook rules |
-| 2026-10-13_claude_repo-setup-help.md | Claude  Code | review repo files for missed steps from textbook setup in files | Checked that the README included how to run steps, and that pixi.toml had smoke task and smoke test passed and that the agent instructions were accurate to what the book said to do. | 
+| Log | Tool | Task | Commits (before -> after) | What I verified |
+|---|---|---|---|---|
+| 2026-10-11_claude_agents-md.md | Claude Chat | drafted AGENTS.md rules | 5275e15 -> 1a5453a | Checked suggested rule output and verified rubric additions worked with the textbook rules |
+| 2026-10-13_claude_repo-setup-help.md | Claude Code | review repo files for missed steps from textbook setup in files | 5d3fd30 -> 72a7c62 | Checked that the README included how to run steps, and that pixi.toml had smoke task and smoke test passed and that the agent instructions were accurate to what the book said to do. |
+| 2026-11-04_claude-code_verify_hw1.md | Claude Code (Sonnet 5.5) | Perform setup verification | 3337682 -> 3337682 | Checked what the model scored and how it did it and if there was any issues trying to smoke test / read repo - looked at what code ran in its shell |
+| 2026-11-04_purple-claudesonnet_verify_hw1.md | UW Purple, Claude Sonnet 5 | Perform setup verification - Step 8c | 3337682 -> 3337682 | Checked what the model scored and how it did it and if there was any issues trying to run code / read repo - checked if the model could read the online repo, and what it did if it wasn't able to |
+| 2026-11-04_purple-gptsol_verify_hw1.md | UW Purple, GPT-6 Sol | Perform setup verification - Step 8c | 3337682 -> 3337682 | Checked what the model scored and how it did it and if there was any issues trying to run code / read repo - checked if the model could read the online repo, and what it did if it wasn't able to |
+
+Commits 1a5453a, 2559ecc, 5d3fd30 and 3337682 were made with AI help before I started adding AI-assisted lines to commit messages; see the matching logs above.
