@@ -1,0 +1,1 @@
+This folder contains completed and in progress homework notebooks assigned in ESS 469

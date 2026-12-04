@@ -1,0 +1,18 @@
+# pixi environment (rebuilt from pixi.toml + pixi.lock with `pixi install`)
+.pixi/
+
+# Jupyter / Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Review copies made for the AI review step (Homework_Clustering 5b)
+review_copy.md
+
+# OS clutter
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Large data: uncomment if you download data here; commit the download script instead
+# data/raw/
